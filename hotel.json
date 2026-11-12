@@ -1,0 +1,183 @@
+{
+  "Datos generales": {
+    "Nombre": "Hotel Costa Valencia",
+    "Estrellas": 4,
+    "Hotel en activo": true,
+    "Check-in": "14:00",
+    "Check-out": "12:00"
+  },
+
+  "Dirección": {
+    "Calle": "Avenida del Puerto 120, Valencia",
+    "Código postal": "46023",
+    "Coordenadas": {
+      "Latitud": 39.4699,
+      "Longitud": -0.3763
+    }
+  },
+
+  "Contacto": {
+    "Email": "reservas@costavalencia.example",
+    "Teléfonos": ["961112233", "961112244"],
+    "Web": false
+  },
+
+  "Servicios": ["Wifi", "Desayuno", "Parking", "Spa"],
+
+  "Habitaciones": [
+    {
+      "id": "H101",
+      "Nº": 101,
+      "Nombre": "Habitación doble",
+      "Precio Noche": 89.9,
+      "Capacidad": 2,
+      "Disponibilidad": true,
+      "Ubicación": {
+        "Planta": 1,
+        "Orientación": "Ciudad"
+      },
+      "Valoraciones": [4, 5, 5]
+    },
+
+    {
+      "id": "H205",
+      "Nº": 205,
+      "Nombre": "Suite-Mar",
+      "Precio Noche": 189.0,
+      "Capacidad": 4,
+      "Disponibilidad": true,
+      "Ubicación": {
+        "Planta": 2,
+        "Orientación": "Mar"
+      },
+      "Valoraciones": [5, 5]
+    },
+
+    {
+      "id": "H310",
+      "Nº": 310,
+      "Nombre": "Individual Económica",
+      "Precio Noche": 59.5,
+      "Capacidad": 1,
+      "Disponibilidad": false,
+      "Ubicación": {
+        "Planta": 3,
+        "Orientación": "Ciudad"
+      },
+      "Valoraciones": false
+    },
+
+    {
+      "Id": "H101",
+      "Equipamiento": ["TV, Aire acondicionado", "Minibar"]
+    },
+
+    {
+      "Id": "H205",
+      "Equipamiento": ["TV, Aire acondicionado", "Jacuzzi, Minibar"]
+    },
+
+    {
+      "Id": "H310",
+      "Equipamiento": false
+    }
+  ],
+
+  "Clientes": [
+    {
+      "Id": "C001",
+      "Nombre": "Laura Giménez",
+      "Nacimiento": "1988-04-12",
+      "Documento": "DNI 12345678Z",
+      "Fidelidad": "Oro - 1250 puntos",
+      "Preferencias": ["Planta alta", "Almohada extra"]
+    },
+
+    {
+      "Id": "C002",
+      "Nombre": "Marc Soler",
+      "Nacimiento": "1995-09-30",
+      "Documento": "Pasaporte XK918273",
+      "Fidelidad": null,
+      "Preferencias": null
+    },
+
+    {
+      "Id": "C003",
+      "Nombre": "Anna Petrova",
+      "Nacimiento": "1979-01-22",
+      "Documento": "NIE Y1234567Y",
+      "Fidelidad": "Plata - 430 puntos",
+      "Preferencias": "Sin Gluten"
+    }
+  ],
+
+  "Reservas": [
+    {
+      "Id": "R001",
+      "Cliente": "C001",
+      "Habitación": "H101",
+      "Fechas": ["10-12-2026", "13-12-2026"],
+      "Estado": "Confirmada",
+      "Pagada": true,
+      "Extras": ["Desayuno 12.50€ X3", "Parking 15.00€ X3"],
+      "Pago y notas": [
+        {
+          "Método de pago": "Tarjeta",
+          "Habitación": 269.7,
+          "Extras": 82.5,
+          "Impuestos": 35.22,
+          "Total": 387.42,
+          "Nota": "Llegada tardía"
+        }
+      ]
+    },
+
+    {
+      "Id": "R002",
+      "Cliente": "C002",
+      "Habitación": "H205",
+      "Fechas": ["20-12-2026", "22-12-2026"],
+      "Estado": "Pendiente",
+      "Pagada": false,
+      "Extras": false,
+      "Pago y notas": "Sin pago todavía"
+    },
+
+    {
+      "Id": "R003",
+      "Cliente": "C003",
+      "Habitación": "H101",
+      "Fechas": ["05-01-2027", "08-01-2027"],
+      "Estado": "Confirmada",
+      "Pagada": true,
+      "Extras": ["Spa 40.00€ X1"],
+      "Pago y notas": [
+        {
+          "Método de pago": "Transferencia",
+          "Habitación": 269.7,
+          "Extras": 40.0,
+          "Impuestos": 30.97,
+          "Total": 340.67,
+          "Nota": "Sin gluten en el desayuno"
+        }
+      ]
+    },
+
+    {
+      "Id": "R004",
+      "Cliente": "C001",
+      "Habitación": "H205",
+      "Fechas": ["14-02-2027", "16-02-2027"],
+      "Estado": "Cancelada",
+      "Pagada": false,
+      "Extras": false,
+      "Pago y notas": [
+        {
+          "Método de pago": null,
+          "Nota": "Cancelada por la clienta"
+        }
+      ]
+    }
+  ]
+}
